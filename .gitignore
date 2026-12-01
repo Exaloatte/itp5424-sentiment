@@ -1,5 +1,14 @@
-data/
-models/
-*.pkl
+# Python & Jupyter
 __pycache__/
 .venv/
+.ipynb_checkpoints/
+
+# Block only the huge transformer model files (>100 MB GitHub limit)
+models/distilbert/
+out/
+*.safetensors
+*.bin
+*.pt
+
+# Optional: ignore raw Kaggle CSV if you only want train/test in GitHub
+# data/Womens Clothing E-Commerce Reviews.csv
