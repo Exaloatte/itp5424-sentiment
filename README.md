@@ -24,7 +24,7 @@
 
 ## 專案階段與進度
 
-目前狀態：Phase 0 與 Phase 2（Data Audit、Data Cleaning、Binary Labeling、80/20 Split 及 EDA 圖表）已經完成並上載至 GitHub。Member B 與 Member C 現可立即開始執行各自階段的任務。
+目前狀態：Phase 0 - Phase 2 已經完成並上載至 GitHub。Member B 與 Member C 現可立即開始執行各自階段的任務。
 
 | Phase | 內容摘要 | 負責組員 | 目前進度 | 
 | ----- | ----- | ----- | ----- | 
@@ -40,11 +40,11 @@
 
 ## 共用參考文獻 (Shared References)
 
-本專題使用的數據集與主要套件已固定。各位組員在撰寫各自負責的 Report 章節時，請依各自章節指定的 APA 內文引用格式 (In-text Citation) 使用:
+本專題使用的數據集與主要套件已固定。各位組員在撰寫各自負責的 Report 章節時，請依以下內文引用格式 (In-text Citation) 使用:
 
-1. **Kaggle Dataset** — In-text citation: `(Agarwal, 2018)`
+1. **Kaggle Dataset** — In-text citation: `(nicapotato, 2018)`
 
-   * Agarwal, N. (`nicapotato`). (2018). *Women's E-Commerce Clothing Reviews* \[Data set\]. Kaggle. https://www.kaggle.com/datasets/nicapotato/womens-ecommerce-clothing-reviews
+   * nicapotato. (2018). *Women's E-Commerce Clothing Reviews* \[Data set\]. Kaggle. https://www.kaggle.com/datasets/nicapotato/womens-ecommerce-clothing-reviews
 
 2. **Scikit-learn Library** — In-text citation: `(Pedregosa et al., 2011)`
 
@@ -127,7 +127,7 @@ itp5424-sentiment/
 
   * **Dataset Preparation & Analysis:**
 
-    * **Citation to use:** Cite `(Agarwal, 2018)` once when introducing the Kaggle dataset.
+    * **Citation to use:** Cite `(nicopotato, 2018)` once when introducing the Kaggle dataset.
 
     * **Data Cleaning Table:** Show how we started with **23,486** raw reviews from Kaggle and removed blank reviews (845), duplicates (7), and neutral 3-star reviews (2,823), leaving **19,811** clean reviews (split 80% for training, 20% for testing).
 
