@@ -1,0 +1,2 @@
+Model,Accuracy,Macro_F1,Neg_Precision,Neg_Recall,Pos_Precision,Pos_Recall,ROC_AUC,Train_Time_Sec
+DistilBERT,0.9604,0.9052,0.8409,0.8249,0.9763,0.9788,0.984,115.83
